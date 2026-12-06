@@ -1,6 +1,6 @@
 # Seal Street
 
-A quiet tech-news reader. An ASCII butterfly becomes a seahorse, and behind it sit the latest articles from 50 technology sources, refreshed every day.
+Minimalistic software providing latest articles with sources for YOUR use.
 
 Available for **Windows** and **Android**. Free to download and use.
 
@@ -48,7 +48,7 @@ Download the newer version from the Releases page and install it over the old on
 
 ## License
 
-Copyright © [Your Name]. All rights reserved.
+Copyright © [jisnuryan]. All rights reserved.
 
 Seal Street is free to use. See [LICENSE.txt](LICENSE.txt) for the full terms. Third-party components are listed in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
