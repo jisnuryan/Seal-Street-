@@ -1,0 +1,23 @@
+Seal Street Freeware License
+
+Copyright (c) [Your Name]. All rights reserved.
+
+1. GRANT. You may download, install and use Seal Street ("the Software") on any device you own or control, for personal or commercial use, at no charge.
+
+2. RESTRICTIONS. You may not:
+   a. copy, modify, adapt, translate or create derivative works of the Software, except as needed to run it;
+   b. reverse engineer, decompile or disassemble the Software, except where the law allows this despite the restriction;
+   c. redistribute, sublicense, sell or rent the Software, or host it for others to download, other than by linking to the official release;
+   d. remove or alter copyright or license notices.
+
+3. OWNERSHIP. The Software, including its source code, design, graphics and text, belongs to the copyright holder. This license grants no ownership.
+
+4. NEWS CONTENT. Articles the Software displays belong to their publishers. The Software shows them for personal reading and links to the original page. This license does not grant rights to republish article content.
+
+5. THIRD-PARTY COMPONENTS. The Software includes components under their own licenses, listed in THIRD-PARTY-NOTICES.txt. Those licenses apply to those components.
+
+6. NO WARRANTY. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+7. LIMITATION OF LIABILITY. TO THE EXTENT THE LAW ALLOWS, THE COPYRIGHT HOLDER IS NOT LIABLE FOR ANY DAMAGES ARISING FROM THE USE OF OR INABILITY TO USE THE SOFTWARE.
+
+8. TERMINATION. This license ends automatically if you breach it. On termination, you must delete all copies of the Software.

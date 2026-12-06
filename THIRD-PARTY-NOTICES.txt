@@ -1,0 +1,24 @@
+THIRD-PARTY NOTICES
+
+Seal Street includes the following third-party software and fonts. Each is used under its own license, reproduced or referenced below.
+
+FONTS (SIL Open Font License 1.1). Full texts are in licenses/.
+- IBM Plex Mono. Copyright IBM Corp. License: licenses/OFL-IBMPlexMono.txt
+- Departure Mono. Copyright its authors. License: licenses/LICENSE-DepartureMono.txt
+- Playfair Display. Copyright The Playfair Display Project Authors. License: licenses/OFL-PlayfairDisplay.txt
+- Cascadia Mono. Copyright Microsoft Corporation. License: [TO VERIFY before publishing: add the license text to licenses/]
+
+PYTHON LIBRARIES (desktop app)
+- pywebview (BSD-3-Clause)
+- feedparser (BSD-2-Clause)
+- trafilatura (Apache-2.0)
+- Pillow (MIT-CMU / HPND)
+- PyInstaller (GPL-2.0-or-later with a bootloader exception that permits closed-source distribution)
+
+ANDROID LIBRARIES (Android app)
+- Jetpack Compose and AndroidX (Apache-2.0)
+- Jsoup (MIT)
+- Readability4J (Apache-2.0)
+- WorkManager (Apache-2.0)
+
+[TO VERIFY before publishing: check the exact versions and license texts in requirements.txt and android/app/build.gradle.kts.]
