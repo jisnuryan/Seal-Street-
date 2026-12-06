@@ -20,5 +20,3 @@ ANDROID LIBRARIES (Android app)
 - Jsoup (MIT)
 - Readability4J (Apache-2.0)
 - WorkManager (Apache-2.0)
-
-[TO VERIFY before publishing: check the exact versions and license texts in requirements.txt and android/app/build.gradle.kts.]
