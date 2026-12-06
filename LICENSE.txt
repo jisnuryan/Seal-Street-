@@ -1,6 +1,6 @@
 Seal Street Freeware License
 
-Copyright (c) [Your Name]. All rights reserved.
+Copyright (c) [jisnuryan]. All rights reserved.
 
 1. GRANT. You may download, install and use Seal Street ("the Software") on any device you own or control, for personal or commercial use, at no charge.
 
