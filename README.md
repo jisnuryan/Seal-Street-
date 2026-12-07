@@ -8,7 +8,7 @@ Available for **Windows** and **Android**. Free to download and use.
 
 Go to the [Releases](../../releases) page and download:
 
-- **Windows:** `SealStreet-Setup-1.1.0.exe`
+- **Windows:** `SealStreet-Setup-1.1.1.exe`
 - **Android:** `SealStreet-1.1.1.apk`
 
 ### Windows
@@ -43,11 +43,10 @@ Each of the three can be switched on or off on its own in **Tuning** (T on Windo
 
 On Android the same three features are in 1.1 too: tap "N SOURCES" on a story to lay out every outlet's version, and open Tuning from the sliders key on the main screen or in the library header. Meaning search runs on the phone itself.
 
-### Android 1.1.1
+### 1.1.1
 
-- The library's top bar now fits narrow phones and large display or text sizes: before, the close key could be pushed off the screen.
-- A story you un-star while Favourites is opening no longer reappears.
-- Fixed a rare crash when search results jumped back to the top.
+- Both apps: a story you un-star while Favourites is opening no longer reappears.
+- Android: the library's top bar now fits narrow phones and large display or text sizes (before, the close key could be pushed off the screen), and a rare crash when search results jumped back to the top is fixed.
 
 ## Privacy
 
