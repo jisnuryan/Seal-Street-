@@ -52,6 +52,4 @@ Copyright © [jisnuryan]. All rights reserved.
 
 Seal Street is free to use. See [LICENSE.txt](LICENSE.txt) for the full terms. Third-party components are listed in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
-## Contact
 
-[your email or GitHub handle]
