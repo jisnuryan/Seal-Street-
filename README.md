@@ -8,8 +8,8 @@ Available for **Windows** and **Android**. Free to download and use.
 
 Go to the [Releases](../../releases) page and download:
 
-- **Windows:** `SealStreet-Setup-1.1.1.exe`
-- **Android:** `SealStreet-1.1.1.apk`
+- **Windows:** `SealStreet-Setup-1.X.exe`
+- **Android:** `SealStreet-1.X.apk`
 
 ### Windows
 
