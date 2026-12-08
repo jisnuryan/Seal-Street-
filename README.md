@@ -52,11 +52,6 @@ On Android the same three features are in 1.1 too: tap "N SOURCES" on a story to
 
 The app has no accounts and no tracking. Articles, favourites and everything the app learns from them are stored on your device and never sent anywhere. The only network requests are to the public feeds and article pages of the sources listed in the app, plus, only if you turn on meaning search, a one-time download of the language model from Hugging Face (huggingface.co). Search queries are never sent anywhere: meaning search runs on your computer or phone.
 
-## Limits
-
-- Background refresh on Android is timed by the operating system, so it can run later than 07:30 or be skipped when the phone is offline or the battery is low.
-- On Windows, the daily refresh runs only when the PC is on.
-- Article text comes from each publisher. Use **read at the source** to see the original page.
 
 ## Updating
 
