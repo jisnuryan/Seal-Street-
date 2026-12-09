@@ -32,21 +32,6 @@ Requires Android 8.0 (API 26) or later.
 - Keeps saved stories readable offline.
 - Search across every source; star articles to keep them in favourites.
 
-### New in 1.1
-
-- **Stories.** When several outlets report the same event, the library shows it once ("3 SOURCES — NOVA LAKE-S"), led by the most complete version. Press → (or click the kicker) to see every outlet's version, with the words only that outlet used highlighted, so you can compare how each one framed it.
-- **For you.** After five saved stories, each day of the feed leans towards the subjects and outlets you save. Days stay in order and nothing is hidden. "Start over" in Tuning forgets what it learned (your favourites stay).
-- **Meaning search.** Optional. Search also finds stories that match by meaning ("chip shortage" finds "semiconductor supply"). Turning it on downloads a 31 MB language model once; turning it off deletes it.
-- **Shortcuts.** Space Space search · Ctrl library · T tuning · K favourites · 1–9 a category · → / ← open or close a story · S save · F fullscreen · Esc back.
-
-Each of the three can be switched on or off on its own in **Tuning** (T on Windows; the sliders key on Android).
-
-On Android the same three features are in 1.1 too: tap "N SOURCES" on a story to lay out every outlet's version, and open Tuning from the sliders key on the main screen or in the library header. Meaning search runs on the phone itself.
-
-### 1.1.1
-
-- Both apps: a story you un-star while Favourites is opening no longer reappears.
-- Android: the library's top bar now fits narrow phones and large display or text sizes (before, the close key could be pushed off the screen), and a rare crash when search results jumped back to the top is fixed.
 
 ## Privacy
 
