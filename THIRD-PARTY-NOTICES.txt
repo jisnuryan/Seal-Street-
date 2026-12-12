@@ -11,7 +11,11 @@ FONTS (SIL Open Font License 1.1). Full texts are in licenses/.
 PYTHON LIBRARIES (desktop app)
 - pywebview (BSD-3-Clause)
 - feedparser (BSD-2-Clause)
-- trafilatura (Apache-2.0)
+- trafilatura, courlan, htmldate (Apache-2.0)
+- ONNX Runtime (MIT), runs the summary model. Licence and its own notices: licenses/ONNXRuntime-LICENSE.txt, licenses/ONNXRuntime-ThirdPartyNotices.txt
+- NumPy (BSD-3-Clause and others). Licences: licenses/NumPy-LICENSES.txt
+- regex (Apache-2.0 and CNRI-Python). Licence: licenses/regex-LICENSE.txt
+- Other libraries bundled with these (lxml, pythonnet, dateparser, certifi and more): licenses/Python-libraries-LICENSES.txt
 - Pillow (MIT-CMU / HPND), build only
 - PyInstaller (GPL-2.0-or-later with a bootloader exception that permits closed-source distribution), build only
 
@@ -20,6 +24,9 @@ ANDROID LIBRARIES (Android app)
 - Kotlin and kotlinx.coroutines (Apache-2.0)
 - jsoup 1.18 (MIT)
 - Readability4J 1.0 (Apache-2.0)
+- ONNX Runtime 1.32 (MIT), runs the summary model. Licence and notices: as listed for the desktop app
 
-LANGUAGE MODEL (desktop and Android apps; downloaded only when meaning search is turned on, not included in the installer or APK)
-- potion-base-8M by Minish Lab (MIT License). https://huggingface.co/minishlab/potion-base-8M
+LANGUAGE MODELS (desktop and Android apps; each downloaded only when its feature is turned on, not included in the installer or APK)
+- Meaning search: potion-base-8M by Minish Lab (MIT License). https://huggingface.co/minishlab/potion-base-8M
+- Summaries: Qwen2.5-0.5B-Instruct by the Qwen team (Apache-2.0). https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct
+  in the ONNX format published at https://huggingface.co/onnx-community/Qwen2.5-0.5B-Instruct
